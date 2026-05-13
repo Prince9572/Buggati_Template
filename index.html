@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bugatti Veyron Experience</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: sans-serif;
+            background-color: #000;
+            /* Allows vertical scrolling but hides side-scrolling bars */
+            overflow-x: hidden;
+        }
+
+        /* --- Section 1 Styles --- */
+        .Main1 {
+            position: relative;
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden;
+        }
+
+        #Main1_Image {
+            height: 100%;
+            width: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .Sub11 {
+            position: absolute;
+            right: 50px;
+            top: 20px;
+        }
+
+        .Sub12 {
+            position: absolute;
+            left: 70px;
+            top: 20px;
+        }
+
+        .Sub11 img, .Sub12 img {
+            width: 200px;
+        }
+
+        .Sub13 {
+            font-size: 2rem;
+            position: absolute;
+            left: 70px;
+            top: 250px;
+            color: silver;
+            z-index: 10;
+        }
+
+        .Sub13 table {
+            margin-bottom: 20px;
+        }
+
+        .Sub13 td {
+            padding: 10px 0;
+            transition: all 0.5s ease;
+            cursor: pointer;
+        }
+
+        .Sub13 td:hover {
+            color: darkred;
+            padding-left: 40px;
+        }
+
+        .Sub14 {
+            position: absolute;
+            bottom: 2vh;
+            width: 100%;
+            text-align: center;
+            font-size: 50px;
+            color: rgba(198, 198, 198, 0.7);
+            transition: all 0.7s ease-in-out;
+            cursor: pointer;
+            pointer-events: none; /* Prevents title from blocking hover effects */
+        }
+
+        .Sub14 span {
+            color: rgb(133, 9, 9);
+            margin-left: 15px;
+        }
+
+        .Main1:hover .Sub14 {
+            color: rgba(198, 198, 198, 1);
+            bottom: 8vh;
+            transform: scale(1.05);
+        }
+
+        /* --- Section 2 Styles --- */
+        .Main2 {
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .Sub21 {
+            width: 40vw;
+            position: absolute;
+            left: 5vw;
+            top: 30vh;
+            font-size: 1.5rem;
+            color: white;
+            text-align: center;
+            z-index: 5;
+        }
+
+        .Sub21 h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .Sub22 {
+            width: 100vw;
+            height: 100vh;
+            position: absolute;
+            left: 100vw; /* Start off-screen right */
+            background-color: brown;
+            transition: all 1.5s ease-in-out;
+        }
+
+        .Sub22 img, .Sub23 img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .Sub23 {
+            width: 100vw;
+            height: 100vh;
+            position: absolute;
+            left: -100vw; /* Start off-screen left */
+            transition: all 1.5s ease-in-out;
+        }
+
+        /* Hover Triggers */
+        .Main2:hover .Sub22 {
+            left: 0;
+        }
+
+        .Main2:hover .Sub23 {
+            left: 0;
+            transition-delay: 3s;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="Main1"> 
+        <img src="image.png" alt="Bugatti Main Background" id="Main1_Image">
+
+        <div class="Sub11">
+            <img src="image copy 2.png" alt="Right Logo">
+        </div>
+
+        <div class="Sub12">
+            <img src="image copy 3.png" alt="Left Logo">
+        </div>
+
+        <div class="Sub13">
+            <table><tr><td>Home</td></tr></table>
+            <table><tr><td>Bookings</td></tr></table>
+            <table><tr><td>Model</td></tr></table>
+            <table><tr><td>Racing</td></tr></table>
+            <table><tr><td>About</td></tr></table>
+        </div>
+
+        <div class="Sub14">
+            <h1>Bugatti<span>Veyron</span></h1>
+        </div>
+    </div>
+
+    <div class="Main2">
+        <div class="Sub21">
+            <h1>Bugatti Veyron</h1>
+            <p>The Bugatti Veyron is a legendary high-performance supercar, produced from 2005 to 2015, renowned as the first modern hypercar. Powered by an 8.0-liter W16 engine with four turbochargers, it produces 1,001–1,200 HP and was designed to blend high-speed performance with ultimate luxury.</p>
+        </div>
+
+        <div class="Sub22">
+            <img src="image copy.png" alt="Portrait view">
+        </div>
+
+        <div class="Sub23">
+            <img src="image copy 4.png" alt="Action view">
+        </div>
+    </div>
+
+</body>
+</html>
